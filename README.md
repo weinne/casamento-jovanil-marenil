@@ -115,9 +115,9 @@ As imagens em `assets/img/` já estão recortadas e comprimidas para a web.
 
 ## 4. Detalhes que valem conferir com o casal
 
-- **Tempo juntos:** o texto diz “39 anos”, mas de 22/01/1987 a 22/01/2027 são
-  **40 anos** — o site usa “quase quatro décadas” para não errar a conta.
-  Vale confirmar a versão preferida.
+- **Tempo juntos:** a história começou em 1988 (dois anos de namoro) e o casal
+  está junto desde **22 de janeiro de 1990** — são **quase quatro décadas**
+  até 22/01/2027.
 - **Horário da recepção:** está como “logo após a cerimônia”. Se houver
   horário fechado no Mirante, é só atualizar.
 - **Traje:** está como “social, com conforto para o calor de Cuiabá”.
