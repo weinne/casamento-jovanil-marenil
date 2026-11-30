@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jovanil e Marenil//Casamento//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:casamento-jovanil-marenil-20270122@local
+DTSTAMP:20261130T120000Z
+DTSTART:20270122T230000Z
+DTEND:20270123T020000Z
+SUMMARY:Casamento religioso - Jovanil & Marenil
+LOCATION:Igreja Bom Jesus da Lapa - Av. Secundaria III, s/n, Tijucal, Cuiaba - MT
+DESCRIPTION:Cerimonia religiosa as 19h. Recepcao em seguida no Mirante das Torres.
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Casamento de Jovanil e Marenil amanha!
+END:VALARM
+END:VEVENT
+END:VCALENDAR
