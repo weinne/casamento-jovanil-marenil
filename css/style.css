@@ -453,31 +453,6 @@ a{ color: inherit; }
   color: var(--ink-3);
 }
 
-.scroll-cue{
-  position:absolute;
-  left:50%;
-  bottom: 1.6rem;
-  transform: translateX(-50%);
-  width: 26px; height: 42px;
-  border: 1px solid var(--ink-3);
-  border-radius: 999px;
-  display:flex;
-  justify-content:center;
-  padding-top: 7px;
-}
-.scroll-cue span{
-  width: 2px; height: 8px;
-  background: var(--rust);
-  border-radius: 2px;
-  animation: cue 2.2s var(--ease) infinite;
-}
-@keyframes cue{
-  0%{ opacity:0; transform: translateY(0); }
-  30%{ opacity:1; }
-  70%{ opacity:1; transform: translateY(12px); }
-  100%{ opacity:0; transform: translateY(14px); }
-}
-
 /* ───────────────── seções ───────────────── */
 
 .section{ padding: var(--sect) 0; position: relative; }
@@ -1188,6 +1163,5 @@ input[aria-invalid="true"], textarea[aria-invalid="true"]{
 @media (prefers-reduced-motion: reduce){
   html{ scroll-behavior: auto; }
   .reveal{ opacity:1; transform:none; transition:none; }
-  .scroll-cue span{ animation:none; }
   *{ animation-duration: .001ms !important; transition-duration: .001ms !important; }
 }
